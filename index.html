@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Convention Ufologique Marseille : conférence et rencontres autour du phénomène OVNI et de l'ufologie.">
+  <meta name="theme-color" content="#07111f">
+  <title>Convention Ufologique Marseille</title>
+  <style>
+    :root{--bg:#07111f;--panel:#101f32;--ink:#f3f7fb;--muted:#a8b7c9;--cyan:#61e3df;--gold:#f0c879;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:absolute;inset:0 0 auto;z-index:5;border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}
+    .mark{width:50px;height:50px;border:1px solid rgba(97,227,223,.7);border-radius:50%;display:grid;place-items:center;color:var(--cyan);font-size:20px;overflow: hidden;flex-shrink: 0;}
+    .mark img {width: 80%;height: 80%;max-width: 80%;max-height: 80%;object-fit: contain;display: block;}
+    .links{display:flex;gap:26px;color:#d5dfeb;font-size:14px}.links a:hover{color:var(--cyan)}
+    .hero{min-height:740px;display:flex;align-items:center;position:relative;overflow:hidden;
+      background-image:linear-gradient(90deg,rgba(4,12,25,.72) 0%,rgba(4,12,25,.38) 52%,rgba(4,12,25,.08) 100%),url('marseille-accueil.png');
+      background-size:cover;background-position:center center;background-repeat:no-repeat}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,12,25,.24),transparent 42%);pointer-events:none}
+    .hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(2px 2px at 12% 22%,#fff 50%,transparent 55%),radial-gradient(1px 1px at 75% 18%,#fff 50%,transparent 55%),radial-gradient(1px 1px at 62% 68%,#fff 50%,transparent 55%),radial-gradient(2px 2px at 88% 76%,#fff 50%,transparent 55%),radial-gradient(1px 1px at 32% 52%,#fff 50%,transparent 55%);opacity:.6}
+    .hero-content{position:relative;z-index:2;padding:150px 0 100px;max-width:700px}
+    .eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.045em;margin:20px 0}
+    h1 span{color:var(--cyan)}.lead{font-size:19px;color:#c2d0df;max-width:590px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+    .btn{padding:13px 21px;border-radius:999px;font-weight:750;font-size:14px;display:inline-flex;align-items:center;justify-content:center;transition:.2s}
+    .primary{background:var(--cyan);color:#06202a}.primary:hover{transform:translateY(-2px);box-shadow:0 10px 28px #61e3df33}
+    .secondary{border:1px solid rgba(255,255,255,.28);color:white}.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    section{padding:92px 0}.section-tag{color:var(--gold);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+    h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.03em;margin:12px 0 18px}
+    .intro{color:var(--muted);max-width:680px;font-size:17px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+    .card{background:linear-gradient(145deg,rgba(20,42,65,.95),rgba(12,27,44,.95));border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:-1px 3px 29px 15px rgba(77, 243, 255, 0.53);}
+    .card .icon{font-size:25px;color:var(--cyan)}.card h3{margin:12px 0 8px;font-size:19px}.card p{color:var(--muted);margin:0;font-size:15px}
+    .event{background:linear-gradient(120deg,#10283c,#0d1d30);border-block:1px solid var(--line)}
+    .eventbox{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+    .details{display:grid;gap:14px;margin-top:25px}.detail{display:flex;gap:14px;align-items:flex-start;color:#d8e3ed}.detail b{display:block;color:white}
+    .placeholder{border:1px solid rgba(97,227,223,.28);border-radius:24px;padding:32px;background:radial-gradient(circle at 50% 15%,rgba(97,227,223,.16),transparent 48%),#0a1828}
+    .placeholder .big{font-size:54px}.placeholder p{color:var(--muted)}
+    .notice{font-size:13px;color:#91a4b8;margin-top:18px}
+    .cta{text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(42,132,151,.2),transparent 60%)}
+    .cta p{color:var(--muted);max-width:600px;margin:0 auto 28px}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:#8fa2b6;font-size:13px}
+    footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.links{display:none}.hero{min-height:720px;background-position:58% center}.hero-content{padding-top:165px}.grid{grid-template-columns:1fr}.eventbox{grid-template-columns:1fr;gap:28px}section{padding:70px 0}}
+      @media(max-width:480px){.hero{background-position:60% center}.hero-content{padding-top:150px}.lead{font-size:16px}}
+  
+    .speaker-section{padding:88px 0;background:linear-gradient(180deg,#091729 0%,#0c1b2d 100%)}
+    .speaker-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr);gap:38px;align-items:center;margin-top:28px}
+    .speaker-video{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#020711;border:1px solid rgba(97,227,223,.28);border-radius:18px;box-shadow:0 22px 60px rgba(0,0,0,.3)}
+    .speaker-copy{padding:28px;border:1px solid var(--line);border-radius:18px;background:rgba(16,31,50,.82)}
+    .speaker-copy h3{font-size:clamp(26px,3vw,38px);margin:0 0 12px}
+    .speaker-copy p{color:var(--muted);margin:0 0 16px}
+    .speaker-topic{margin-top:22px;padding:16px 18px;border-left:3px solid var(--gold);background:rgba(240,200,121,.08);border-radius:0 12px 12px 0}
+    .speaker-topic b{display:block;color:var(--gold);margin-bottom:5px}
+    .video-note{font-size:13px;color:var(--muted);margin-top:10px}
+    @media(max-width:760px){.speaker-grid{grid-template-columns:1fr}.speaker-copy{padding:22px}.links{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:12px}.nav{height:auto;min-height:82px;padding:12px 0}}
+
+
+    /* Loader mobile : autoplay si autorisé, démarrage tactile sinon */
+    body.is-loading{overflow:hidden}
+    #site-loader{position:fixed;inset:0;z-index:99999;background:#020817;display:grid;place-items:center;opacity:1;visibility:visible;transition:opacity .9s ease,visibility .9s ease}
+    #site-loader.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+    #loader-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#020817}
+    #loader-action{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #fff;border-radius:999px;background:rgba(0,0,0,.68);color:#fff;padding:15px 24px;font:inherit;font-weight:700;cursor:pointer}
+    #site-loader.is-playing #loader-action{left:auto;top:auto;right:16px;bottom:16px;transform:none;padding:10px 16px;font-size:13px}
+    #loader-hint{position:absolute;z-index:2;bottom:20px;left:16px;right:16px;text-align:center;color:#fff;text-shadow:0 2px 8px #000;font-size:13px}
+    @media(prefers-reduced-motion:reduce){#site-loader{transition:none}}
+
+  </style>
+</head>
+<body class="is-loading">
+
+<div id="site-loader" aria-label="Introduction vidéo de la Convention Ufologique Marseille">
+  <video id="loader-video" muted playsinline webkit-playsinline preload="auto"><source src="loader-intro.mp4" type="video/mp4"></video>
+  <button id="loader-action" type="button">Lancer l’introduction</button>
+  <p id="loader-hint">Si la vidéo ne démarre pas, touchez le bouton.</p>
+</div>
+
+<header><div class="wrap nav">
+  <a class="brand" href="#accueil"><span class="mark"><img src="logo.png" alt="repas ufologique"></span><span>CONVENTION<br>UFOLOGIQUE MARSEILLE</span></a>
+  <nav class="links"><a href="#apropos">La convention</a><a href="#programme">La conférence</a><a href="#intervenant">L’intervenant</a><a href="#infos">Informations</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+  <section class="hero" id="accueil">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow">Curiosité · Recherche · Échange</div>
+      <h1>Et si nous<br>regardions <span>plus loin&nbsp;?</span></h1>
+      <p class="lead">Bienvenue à la Convention Ufologique Marseille, un rendez-vous consacré à l'ufologie, aux phénomènes aérospatiaux non identifiés et aux grandes questions qu'ils soulèvent.</p>
+      <div class="actions"><a class="btn primary" href="#programme">Découvrir la conférence</a><a class="btn secondary" href="#contact">Nous contacter</a></div>
+    </div></div>
+  </section>
+
+  <section id="apropos"><div class="wrap">
+    <div class="section-tag">La convention</div>
+    <h2>Un espace pour s'informer<br>et échanger librement.</h2>
+    <p class="intro">La Convention Ufologique Marseille propose une rencontre autour de l'étude des phénomènes inexpliqués dans le ciel. L'objectif : partager des informations, écouter différents points de vue et encourager une réflexion ouverte, curieuse et respectueuse.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">◎</div><h3>Comprendre</h3><p>Découvrir l'ufologie, son histoire, ses observations et les démarches d'analyse des témoignages.</p></article>
+      <article class="card"><div class="icon">✧</div><h3>Échanger</h3><p>Rencontrer des personnes intéressées par le sujet et confronter les idées dans un esprit de dialogue.</p></article>
+      <article class="card"><div class="icon">⌁</div><h3>Explorer</h3><p>Aborder les questions scientifiques, historiques et sociétales liées aux phénomènes aérospatiaux non identifiés.</p></article>
+    </div>
+  </div></section>
+
+  <section class="event" id="programme"><div class="wrap eventbox">
+    <div><div class="section-tag">Temps fort</div><h2>Une conférence ufologique à Marseille</h2>
+      <p class="intro">Une occasion de se réunir autour du phénomène OVNI, de témoignages, de recherches et de pistes de réflexion.</p>
+      <div class="details">
+        <div class="detail"><span>📅</span><div><b>Date</b>À préciser</div></div>
+        <div class="detail"><span>📍</span><div><b>Lieu</b>Marseille — adresse à confirmer</div></div>
+        <div class="detail"><span>🎤</span><div><b>Au programme</b>Conférence, échanges avec le public et temps de questions-réponses (à confirmer)</div></div>
+      </div>
+      <p class="notice">Les informations pratiques seront mises à jour dès qu'elles seront confirmées.</p>
+    </div>
+    <aside class="placeholder"><div class="big">🛸</div><h3>Le ciel nous questionne.</h3><p>Une rencontre pour apprendre, questionner et partager autour de l'ufologie.</p><a class="btn secondary" href="#contact">Recevoir des informations</a></aside>
+  </div></section>
+
+
+  <section class="speaker-section" id="intervenant">
+    <div class="wrap">
+      <div class="section-tag">À la rencontre de l’intervenant</div>
+      <h2>Mickaël Ballay</h2>
+      <div class="speaker-grid">
+        <div>
+          <div class="speaker-video" style="aspect-ratio:16/9;overflow:hidden;border-radius:14px">
+            <iframe src="https://www.youtube-nocookie.com/embed/-GLa1gXCzwQ" title="Mickaël Ballay — teaser vidéo" style="width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="video-note">Teaser vidéo de Mickaël Ballay — utilisez les commandes du lecteur pour lancer la lecture.</p>
+        </div>
+        <div class="speaker-copy">
+          <h3>Mickaël Ballay</h3>
+          <p>Mickaël Ballay est l'auteur du protocole Taranis permettant de filmer dans le ciel ce que l'œil ne voit pas.</p>
+          <div class="speaker-topic">
+            <b>Thème de la conférence-projection</b>
+            Ufologie et son évolution vers une science véritable.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="infos"><div class="wrap">
+    <div class="section-tag">Participer</div><h2>Rejoignez la rencontre.</h2>
+    <p class="intro">Que vous soyez passionné, curieux ou simplement désireux d'en apprendre davantage, vous êtes les bienvenus. Les modalités d'inscription et les éventuelles conditions d'accès seront annoncées prochainement.</p>
+  </div></section>
+
+  <section class="cta" id="contact"><div class="wrap">
+    <div class="section-tag">Restons en contact</div><h2>Une question ? Envie de participer ?</h2>
+    <p>Écrivez-nous pour obtenir des renseignements sur la conférence ou suivre les prochaines annonces de la Convention Ufologique Marseille.</p>
+    <!-- Remplacez l'adresse ci-dessous par votre adresse e-mail. -->
+    <a class="btn primary" href="mailto:contact@exemple.fr?subject=Convention%20Ufologique%20Marseille">Nous contacter par e-mail</a>
+    <p class="notice">Pensez à remplacer contact@exemple.fr par votre véritable adresse e-mail.</p>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> Convention Ufologique Marseille</span><span>Un rendez-vous de découverte et d'échange autour de l'ufologie.</span></div></footer>
+
+<script>
+(() => {
+ const loader=document.getElementById('site-loader'), video=document.getElementById('loader-video'), action=document.getElementById('loader-action'), hint=document.getElementById('loader-hint');
+ if(!loader||!video||!action)return; let closed=false,playing=false;
+ function closeLoader(){if(closed)return;closed=true;loader.classList.add('is-leaving');document.body.classList.remove('is-loading');try{video.pause()}catch(e){}setTimeout(()=>loader.remove(),950)}
+ function play(){video.muted=true;video.setAttribute('muted','');video.playsInline=true;const p=video.play();if(p&&p.then)p.then(()=>{playing=true;loader.classList.add('is-playing');action.textContent='Passer l’introduction';hint.textContent='';}).catch(()=>{action.textContent='Lire la vidéo';hint.textContent='Chrome bloque le démarrage automatique : touchez « Lire la vidéo ». ';});else{playing=true;loader.classList.add('is-playing');action.textContent='Passer l’introduction';}}
+ action.addEventListener('click',()=>{if(playing)closeLoader();else play()});
+ video.addEventListener('ended',closeLoader,{once:true});
+ video.addEventListener('error',()=>{hint.textContent='La vidéo ne peut pas être lue. Vous pouvez accéder au site.';action.textContent='Accéder au site';action.onclick=closeLoader;},{once:true});
+ play();
+})();
+</script>
+
+</body></html>
